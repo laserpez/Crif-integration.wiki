@@ -49,3 +49,19 @@ if (response.Result.Code.Equals("OK"))
 ```
 
 [Qui](Search-CompanyItem) è possibile vedere il dettaglio dell'oggetto `CompanyItem`.
+
+Qui invece è possibile vedere i possibili codici di errore in `response.Result.Code`:
+
+|Codice|Severity|Message (en)|Messaggio (it)|
+|------|--------|-------|---------|
+|AU001|Error|Invalid UserID|UserID non valido
+|AU002|Error|Invalid Password|Password non valida
+|AZ002|Error|Product not authorized|Prodotto non autorizzato
+|GE001|Fatal|System Error|Errore di sistema
+|CS001|Error|At least one of the following fields is mandatory: Company Name, Tax Code, Vat Code, CCIAA and REA;|Almeno uno dei seguenti criteri di ricerca deve essere compilato: Denominazione, CF, PIVA, CCIAA e REA
+|CS002|Error|If one of CCIAA and REA is not null, then both must be not null|Se uno fra CCIAA e REA è presente allora entrambi sono obbligatori.
+|CS003|Error|TAX code has wrong format|Il codice fiscale ha formato sbagliato
+|CS004|Error|VAT code has wrong format|La partita IVA ha formato sbagliato
+|CS005|Error|REA Number has wrong format|Il numero REA ha formato sbagliato
+|CS006|Information|No candidates resulted for the given input criteria.|Nessun risultato trovato per i criteri di ricerca forniti.
+|CIL010|Error|Tax/Vat Code Invalid Format|Formato Cf/Piva Non Valido
