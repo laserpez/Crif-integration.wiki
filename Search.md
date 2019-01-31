@@ -2,7 +2,7 @@ Il Web service dà la possibilità di effettuare una ricerca anagrafica impresa
 
 L’URL è https://dis.cribis.com/Search/2012-04-20/
 
-```
+```C#
 // esempio di chiamata in C#
 
 var transactionGuid = Guid.NewGuid();
