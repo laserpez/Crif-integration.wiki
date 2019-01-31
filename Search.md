@@ -28,3 +28,7 @@ var response = searchClient.CompanySearch(
                                     out InquiryCompanyDetails inquiryDetails,
                                     out CompanyItem[] companyList);
 ```
+
+il `transactionGuid` appena generato verrà riportato nella `response` della chiamata.
+
+Maggiori dettagli sul parametro `searchData` sono disponibili [qui](CompanySearchData).
