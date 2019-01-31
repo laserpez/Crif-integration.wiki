@@ -31,4 +31,4 @@ var response = searchClient.CompanySearch(
 
 il `transactionGuid` appena generato verrà riportato nella `response` della chiamata.
 
-Maggiori dettagli sul parametro `searchData` sono disponibili [qui](CompanySearchData).
+Maggiori dettagli sul parametro `searchData` sono disponibili [qui](Search-CompanySearchData).
