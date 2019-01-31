@@ -42,6 +42,17 @@ Questo un esempio di risposta:
   }
 ]
 ```
+
+### Domini dei campi
+- [`LegalFormCode`](#legalformcode-e-legalformdescription)
+- [`LegalFormDescription`](#legalformcode-e-legalformdescription)
+- [`UnitTypeCode`](#unittypecode-e-unittypedescription)
+- [`UnitTypeDescription`](#unittypecode-e-unittypedescription)
+- [`CompanyStatusCode`](#companystatuscode-e-companystatusdescription)
+- [`CompanyStatusDescription`](#companystatuscode-e-companystatusdescription)
+- [`ActivityStatusCode`](#activitystatuscode-e-activitystatusdescription)
+- [`ActivityStatusDescription`](#activitystatuscode-e-activitystatusdescription)
+
 ### LegalFormCode e LegalFormDescription 
 
 | LegalFormCode | LegalFormDescription  |
@@ -119,6 +130,19 @@ Questo un esempio di risposta:
 |SV|SOCIETA' TRA AVVOCATI
 |SZ|SOCIETA' NON PREVISTA DALLA LEGISLAZIONE ITALIANA
 |XX|NON PRECISATA
+
+### UnitTypeCode e UnitTypeDescription
+| UnitTypeCode | UnitTypeDescription |
+| -------------: | -----|
+|S |Sede
+|SL|Sede Legale
+|UL|Unita’ Locale
+
+### CompanyStatusCode e CompanyStatusDescription
+| CompanyStatusCode | CompanyStatusDescription |
+| -------------: | -----|
+|R|Registrata|
+|C|Cancellata|
 
 ### ActivityStatusCode e ActivityStatusDescription
 
