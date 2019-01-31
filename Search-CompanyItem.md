@@ -42,6 +42,7 @@ Questo un esempio di risposta:
   }
 ]
 ```
+Per quanto riguarda `FlagNewsAvailable` e `FlagPaymentInfoAvailable`, sono da considerarsi per il momento _out of scope_.
 
 ### Domini dei campi
 - [`LegalFormCode`](#legalformcode-e-legalformdescription)
