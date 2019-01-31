@@ -1,6 +1,6 @@
 ### Descrizione dell'oggetto CompanySearchData.
 
-Un'istanza di questo oggetto viene passata alla chiamata `CompanySearch`.
+Un'istanza di questo oggetto viene passata alla chiamata [`CompanySearch`](Search)
 
 Nessuna delle proprietà deve essere valorizzata per forza ma tenere a mente che 
 - `FlagActiveOnly`;
