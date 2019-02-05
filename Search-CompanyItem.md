@@ -52,7 +52,7 @@ Per quanto riguarda `FlagNewsAvailable` e `FlagPaymentInfoAvailable`, sono da co
 - [`CompanyStatusCode`](#companystatuscode-e-companystatusdescription)
 - [`CompanyStatusDescription`](#companystatuscode-e-companystatusdescription)
 - [`ActivityStatusCode`](#activitystatuscode-e-activitystatusdescription)
-- [`ActivityStatusDescription`](#activitystatuscode-e-activitystatusdescription)
+- [`ActivityStatusCodeDescription`](#activitystatuscode-e-activitystatuscodedescription)
 
 ### LegalFormCode e LegalFormDescription 
 
@@ -145,9 +145,9 @@ Per quanto riguarda `FlagNewsAvailable` e `FlagPaymentInfoAvailable`, sono da co
 |R|Registrata|
 |C|Cancellata|
 
-### ActivityStatusCode e ActivityStatusDescription
+### ActivityStatusCode e ActivityStatusCodeDescription
 
-| ActivityStatusCode | ActivityStatusDescription |
+| ActivityStatusCode | ActivityStatusCodeDescription |
 | -------------: | -----|
 |A|Attiva|
 |CANC|Cessata|
