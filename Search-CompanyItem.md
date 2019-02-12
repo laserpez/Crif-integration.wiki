@@ -51,7 +51,7 @@ Per quanto riguarda `FlagNewsAvailable` e `FlagPaymentInfoAvailable`, sono da co
 - [`UnitTypeDescription`](#unittypecode-e-unittypedescription)
 - [`CompanyStatusCode`](#companystatuscode-e-companystatusdescription)
 - [`CompanyStatusDescription`](#companystatuscode-e-companystatusdescription)
-- [`ActivityStatusCode`](#activitystatuscode-e-activitystatusdescription)
+- [`ActivityStatusCode`](#activitystatuscode-e-activitystatuscodedescription)
 - [`ActivityStatusCodeDescription`](#activitystatuscode-e-activitystatuscodedescription)
 
 ### LegalFormCode e LegalFormDescription 
